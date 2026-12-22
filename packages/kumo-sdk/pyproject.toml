@@ -60,7 +60,7 @@ documentation="https://kumo.ai/docs"
 kumo-api = { workspace = true }
 
 [build-system]
-requires = ["setuptools>=77", "setuptools_scm"]
+requires = ["setuptools>=84.1.0", "setuptools_scm"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
